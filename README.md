@@ -12,7 +12,7 @@ I work as a postdoctoral research associate at the University of Exeter. In the 
 - [`GWfGMetapopDemography`](https://github.com/LukeOzsanlav/GWfGMetapopDemography): Drivers of reproducitve success in Arctic breeding White-fronted Geese [doi.org/10.1002/ece3.10281](https://doi.org/10.1002/ece3.10281)
 - [`ExMove`](https://github.com/ExMove/ExMove): Methods guide for processing and visualistion of animal tracking data [https://doi.org/10.1111/1365-2656.14111](https://doi.org/10.1111/1365-2656.14111)
 - [`Islay_ShootingDisturbance`](https://github.com/LukeOzsanlav/Islay_ShootingDisturbance): Impacts of shooting on wildfowl movement, energetics and habitat use [https://doi.org/10.1002/eap.3032](https://doi.org/10.1002/eap.3032)
-- [`Phylloscupus_Isotopes`](https://github.com/LukeOzsanlav/Phylloscupus_Isotopes): Exploring the origins of Phylloscopus warblers on migrtaion in the UK (In review)
+- [`Phylloscupus_Isotopes`](https://github.com/LukeOzsanlav/Phylloscupus_Isotopes): Exploring the origins of Phylloscopus warblers on migration in the UK (In review)
 
 ## [Reports](https://github.com/stars/LukeOzsanlav/lists/reports) 🚀
 - [`Seabird_AvoidanceRates`](https://github.com/LukeOzsanlav/Seabird_AvoidanceRates): Calculating avoidance rates for collision risk modelling of seabird-windfarm interactions [link to report](https://hub.jncc.gov.uk/assets/de5903fe-81c5-4a37-a5bc-387cf704924d)
